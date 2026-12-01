@@ -1,33 +1,33 @@
 {
-  "updated_at": "2026-11-30 12:33:45 (台北時間)",
-  "updated_at_utc": "2026-11-30 04:33:45 (UTC)",
+  "updated_at": "2026-12-01 20:23:55 (台北時間)",
+  "updated_at_utc": "2026-12-01 12:23:55 (UTC)",
   "exchange_rates": {
-    "USD/TWD": 32.9648,
-    "USD/JPY": 159.5414,
-    "USD/EUR": 0.9143,
-    "USD/GBP": 0.7634,
-    "USD/CNY": 6.6639,
-    "USD/AUD": 1.5048,
-    "USD/CAD": 1.4251,
-    "USD/CHF": 0.8365,
-    "USD/HKD": 7.8286,
-    "USD/KRW": 1334.2815,
-    "USD/SGD": 1.2907,
-    "USD/INR": 93.1546
+    "USD/TWD": 32.8956,
+    "USD/JPY": 159.6318,
+    "USD/EUR": 0.9183,
+    "USD/GBP": 0.7667,
+    "USD/CNY": 6.6676,
+    "USD/AUD": 1.5119,
+    "USD/CAD": 1.4276,
+    "USD/CHF": 0.8413,
+    "USD/HKD": 7.8316,
+    "USD/KRW": 1327.6022,
+    "USD/SGD": 1.2911,
+    "USD/INR": 92.3848
   },
   "exchange_changes": {
-    "USD/TWD": -0.04,
-    "USD/JPY": 0.01,
-    "USD/EUR": 0.08,
-    "USD/GBP": 0.04,
-    "USD/CNY": -0.17,
-    "USD/AUD": 0.12,
-    "USD/CAD": 0.06,
-    "USD/CHF": 0.07,
-    "USD/HKD": -0.0,
-    "USD/KRW": -0.09,
-    "USD/SGD": 0.0,
-    "USD/INR": 0.23
+    "USD/TWD": -0.21,
+    "USD/JPY": 0.06,
+    "USD/EUR": 0.44,
+    "USD/GBP": 0.43,
+    "USD/CNY": 0.06,
+    "USD/AUD": 0.47,
+    "USD/CAD": 0.18,
+    "USD/CHF": 0.57,
+    "USD/HKD": 0.04,
+    "USD/KRW": -0.5,
+    "USD/SGD": 0.03,
+    "USD/INR": -0.83
   },
   "stocks": {
     "道瓊": {
@@ -65,28 +65,36 @@
   },
   "news_economy": [
     {
-      "title": "Graduates from poor backgrounds earn thousands less over their careers, think tank says",
-      "url": "https://www.bbc.co.uk/news/articles/crgqx4dl0xqvo?at_medium=RSS&at_campaign=rss"
+      "title": "Thames Water's lenders submit last ditch rescue plan",
+      "url": "https://www.bbc.co.uk/news/articles/cqy4jpx8l1g3o?at_medium=RSS&at_campaign=rss"
     },
     {
-      "title": "What's a tax code? And why you should check yours",
-      "url": "https://www.bbc.co.uk/news/articles/cjy5xpn0n9pko?at_medium=RSS&at_campaign=rss"
+      "title": "Anthropic says it has found theoretical weaknesses in encryption technology",
+      "url": "https://www.bbc.co.uk/news/articles/c6y80vl349zko?at_medium=RSS&at_campaign=rss"
     },
     {
-      "title": "Harsh winter in Europe could drive energy prices 'even higher', agency boss warns",
-      "url": "https://www.bbc.co.uk/news/articles/cm3vgznnkdqdo?at_medium=RSS&at_campaign=rss"
+      "title": "Nvidia's Huang faces national security questions from Congress over alleged China spy",
+      "url": "https://www.bbc.co.uk/news/articles/cv5y1l4k1gwdo?at_medium=RSS&at_campaign=rss"
     },
     {
-      "title": "'I don't know what I'd do without it': Why shoppers and staff fear losing Poundland",
-      "url": "https://www.bbc.co.uk/news/articles/c65y1l9j7j9ko?at_medium=RSS&at_campaign=rss"
+      "title": "How Nvidia became a money-making machine worth trillions",
+      "url": "https://www.bbc.co.uk/news/articles/cmlywr43871do?at_medium=RSS&at_campaign=rss"
     },
     {
-      "title": "Faisal Islam: Why Trump's new tariffs are less of a threat",
-      "url": "https://www.bbc.co.uk/news/articles/c6r7g4e3yep1o?at_medium=RSS&at_campaign=rss"
+      "title": "Post Office Horizon scandal victim calls for action as inquiry focuses on 15 suspects",
+      "url": "https://www.bbc.co.uk/news/articles/cw9876v28l8no?at_medium=RSS&at_campaign=rss"
     }
   ],
   "news_markets": [],
   "news_ai": [
+    {
+      "title": "VMware migration reduces Romanoff Renovations IT costs by 40 percent",
+      "url": "https://arstechnica.com/information-technology/2026/11/vmware-migration-reduces-romanoff-renovations-it-costs-by-40-percent/"
+    },
+    {
+      "title": "Amazon takes another shot at productivity software, this time with AI agents",
+      "url": "https://arstechnica.com/information-technology/2026/11/amazon-takes-another-shot-at-productivity-software-this-time-with-ai-agents/"
+    },
     {
       "title": "Backblaze explains why it's sharing customer information with advertisers",
       "url": "https://arstechnica.com/information-technology/2026/11/backblaze-explains-why-its-sharing-customer-information-with-advertisers/"
@@ -98,14 +106,6 @@
     {
       "title": "Researcher plants 2m canaries into the AI supply chain. A privacy disaster surfaced.",
       "url": "https://arstechnica.com/security/2026/11/a-leaky-ai-supply-chain-is-exposing-secret-user-data-at-an-alarming-rate/"
-    },
-    {
-      "title": "Man hired by Russia spied on Silicon Valley tech and defense company, feds say",
-      "url": "https://arstechnica.com/security/2026/11/man-charged-with-spying-on-silicon-valley-tech-and-defense-company-for-russia/"
-    },
-    {
-      "title": "How to tell a cyberattack from a plain old outage",
-      "url": "https://arstechnica.com/security/2026/11/how-to-tell-a-cyberattack-from-a-plain-old-outage/"
     }
   ],
   "forecast_economy": "經濟情勢偏穩，雲端與晶片仍是主軸；追蹤監管進展與估值壓力。",
