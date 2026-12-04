@@ -1,33 +1,33 @@
 {
-  "updated_at": "2026-12-04 06:21:21 (台北時間)",
-  "updated_at_utc": "2026-12-03 22:21:21 (UTC)",
+  "updated_at": "2026-12-04 19:42:34 (台北時間)",
+  "updated_at_utc": "2026-12-04 11:42:34 (UTC)",
   "exchange_rates": {
-    "USD/TWD": 32.9539,
-    "USD/JPY": 160.8646,
-    "USD/EUR": 0.9219,
-    "USD/GBP": 0.7683,
-    "USD/CNY": 6.675,
-    "USD/AUD": 1.5075,
-    "USD/CAD": 1.4238,
-    "USD/CHF": 0.8491,
-    "USD/HKD": 7.8367,
-    "USD/KRW": 1326.7696,
-    "USD/SGD": 1.2942,
-    "USD/INR": 93.0807
+    "USD/TWD": 32.9386,
+    "USD/JPY": 160.7405,
+    "USD/EUR": 0.9241,
+    "USD/GBP": 0.7709,
+    "USD/CNY": 6.6735,
+    "USD/AUD": 1.5102,
+    "USD/CAD": 1.4266,
+    "USD/CHF": 0.8511,
+    "USD/HKD": 7.8339,
+    "USD/KRW": 1319.7018,
+    "USD/SGD": 1.2943,
+    "USD/INR": 93.0873
   },
   "exchange_changes": {
-    "USD/TWD": 0.15,
-    "USD/JPY": 0.31,
-    "USD/EUR": 0.27,
-    "USD/GBP": 0.12,
-    "USD/CNY": -0.04,
-    "USD/AUD": -0.08,
-    "USD/CAD": -0.17,
-    "USD/CHF": 0.43,
-    "USD/HKD": -0.03,
-    "USD/KRW": -0.03,
-    "USD/SGD": 0.18,
-    "USD/INR": 0.53
+    "USD/TWD": -0.05,
+    "USD/JPY": -0.08,
+    "USD/EUR": 0.24,
+    "USD/GBP": 0.34,
+    "USD/CNY": -0.02,
+    "USD/AUD": 0.18,
+    "USD/CAD": 0.2,
+    "USD/CHF": 0.24,
+    "USD/HKD": -0.04,
+    "USD/KRW": -0.53,
+    "USD/SGD": 0.01,
+    "USD/INR": 0.01
   },
   "stocks": {
     "道瓊": {
@@ -65,24 +65,24 @@
   },
   "news_economy": [
     {
+      "title": "OECD upgrades UK growth outlook but  says inflation risks remain",
+      "url": "https://www.bbc.co.uk/news/articles/ckj05n9p4v3mo?at_medium=RSS&at_campaign=rss"
+    },
+    {
+      "title": "The biggest revelations of Jensen Huang's week in Washington",
+      "url": "https://www.bbc.co.uk/news/articles/cw1l0r63np6qo?at_medium=RSS&at_campaign=rss"
+    },
+    {
+      "title": "Bitcoin hits two-year low over AI encryption fears",
+      "url": "https://www.bbc.co.uk/news/articles/cw5y12262y5no?at_medium=RSS&at_campaign=rss"
+    },
+    {
       "title": "Jensen Huang says AI chips were smuggled into China in bruising Senate hearing",
       "url": "https://www.bbc.co.uk/news/articles/cmrrgn7k29wdo?at_medium=RSS&at_campaign=rss"
     },
     {
-      "title": "Electricity grid operator boss resigns as government backs fresh leadership",
-      "url": "https://www.bbc.co.uk/news/articles/cr20vzlgq2z5o?at_medium=RSS&at_campaign=rss"
-    },
-    {
-      "title": "Petrol prices fall 16p in November in biggest monthly drop on record",
-      "url": "https://www.bbc.co.uk/news/articles/c6jrejp0x2pyo?at_medium=RSS&at_campaign=rss"
-    },
-    {
-      "title": "Tech companies issue urgent call for advanced security over AI threat",
-      "url": "https://www.bbc.co.uk/news/articles/cm9w9xrkqk5no?at_medium=RSS&at_campaign=rss"
-    },
-    {
-      "title": "Suspected China spy Alice Huang asked Jensen Huang for Nvidia job, says lawmaker",
-      "url": "https://www.bbc.co.uk/news/articles/ckqx5ywn9r5lo?at_medium=RSS&at_campaign=rss"
+      "title": "From spending limits to wacky gifts: What makes a good Secret Santa present?",
+      "url": "https://www.bbc.co.uk/news/articles/c8e39xwq0q35o?at_medium=RSS&at_campaign=rss"
     }
   ],
   "news_markets": [],
