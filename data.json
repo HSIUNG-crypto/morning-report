@@ -1,33 +1,33 @@
 {
-  "updated_at": "2026-12-06 12:21:12 (台北時間)",
-  "updated_at_utc": "2026-12-06 04:21:12 (UTC)",
+  "updated_at": "2026-12-07 12:43:19 (台北時間)",
+  "updated_at_utc": "2026-12-07 04:43:19 (UTC)",
   "exchange_rates": {
-    "USD/TWD": 33.0104,
-    "USD/JPY": 160.7399,
-    "USD/EUR": 0.9239,
-    "USD/GBP": 0.7708,
-    "USD/CNY": 6.6859,
-    "USD/AUD": 1.5193,
-    "USD/CAD": 1.4229,
-    "USD/CHF": 0.8524,
-    "USD/HKD": 7.8341,
-    "USD/KRW": 1318.8537,
-    "USD/SGD": 1.2953,
-    "USD/INR": 93.0982
+    "USD/TWD": 33.0254,
+    "USD/JPY": 160.7234,
+    "USD/EUR": 0.9242,
+    "USD/GBP": 0.7703,
+    "USD/CNY": 6.674,
+    "USD/AUD": 1.519,
+    "USD/CAD": 1.4231,
+    "USD/CHF": 0.8529,
+    "USD/HKD": 7.8334,
+    "USD/KRW": 1317.6352,
+    "USD/SGD": 1.2956,
+    "USD/INR": 93.1553
   },
   "exchange_changes": {
-    "USD/TWD": -0.02,
-    "USD/JPY": 0.01,
-    "USD/EUR": 0.01,
-    "USD/GBP": 0.01,
-    "USD/CNY": 0.08,
-    "USD/AUD": 0.03,
-    "USD/CAD": 0.0,
-    "USD/CHF": 0.0,
-    "USD/HKD": -0.0,
-    "USD/KRW": 0.01,
-    "USD/SGD": 0.0,
-    "USD/INR": 0.03
+    "USD/TWD": 0.05,
+    "USD/JPY": -0.01,
+    "USD/EUR": 0.03,
+    "USD/GBP": -0.06,
+    "USD/CNY": -0.18,
+    "USD/AUD": -0.02,
+    "USD/CAD": 0.01,
+    "USD/CHF": 0.06,
+    "USD/HKD": -0.01,
+    "USD/KRW": -0.09,
+    "USD/SGD": 0.02,
+    "USD/INR": 0.06
   },
   "stocks": {
     "道瓊": {
@@ -65,24 +65,24 @@
   },
   "news_economy": [
     {
-      "title": "Nvidia shares tumble and US markets slide on ongoing AI concerns",
-      "url": "https://www.bbc.co.uk/news/articles/cqgm340l8x41o?at_medium=RSS&at_campaign=rss"
+      "title": "New 23-hour-a-day Wall Street trading kicks off in Asia",
+      "url": "https://www.bbc.co.uk/news/articles/cm7025epy6n3o?at_medium=RSS&at_campaign=rss"
     },
     {
-      "title": "Trump defends Jensen Huang day after Nvidia CEO's grilling in Congress",
-      "url": "https://www.bbc.co.uk/news/articles/cm4gn0k3yl1do?at_medium=RSS&at_campaign=rss"
+      "title": "Will more budget airlines go bankrupt and ticket prices go up?",
+      "url": "https://www.bbc.co.uk/news/articles/cklyew7pg22go?at_medium=RSS&at_campaign=rss"
     },
     {
-      "title": "Surprise 6,000 fall in US jobs in November ahead of Fed rate decision",
-      "url": "https://www.bbc.co.uk/news/articles/c5y4jgzp8n3mo?at_medium=RSS&at_campaign=rss"
+      "title": "Dodging rounds and ditching impulse buys – three ways to save in December",
+      "url": "https://www.bbc.co.uk/news/articles/cm5y1qvxlvedo?at_medium=RSS&at_campaign=rss"
     },
     {
-      "title": "Wall Street to launch all-night share trading",
-      "url": "https://www.bbc.co.uk/news/articles/c94gnlype6g8o?at_medium=RSS&at_campaign=rss"
+      "title": "Business secretary warns against laws to slow AI development",
+      "url": "https://www.bbc.co.uk/news/articles/cwm2j1j8j2g1o?at_medium=RSS&at_campaign=rss"
     },
     {
-      "title": "OECD upgrades UK growth outlook but  says inflation risks remain",
-      "url": "https://www.bbc.co.uk/news/articles/ckj05n9p4v3mo?at_medium=RSS&at_campaign=rss"
+      "title": "The powerful figures and detail behind Man City deception - over 958 pages",
+      "url": "https://www.bbc.co.uk/sport/football/articles/c60rkx81qxg7o?at_medium=RSS&at_campaign=rss"
     }
   ],
   "news_markets": [],
@@ -108,7 +108,7 @@
       "url": "https://arstechnica.com/information-technology/2026/11/backblaze-explains-why-its-sharing-customer-information-with-advertisers/"
     }
   ],
-  "forecast_economy": "經濟情勢偏弱，雲端與晶片仍是主軸；追蹤監管進展與估值壓力。",
+  "forecast_economy": "經濟情勢偏穩，雲端與晶片仍是主軸；追蹤監管進展與估值壓力。",
   "forecast_markets": "",
   "forecast_ai": "AI情勢偏穩，雲端與晶片仍是主軸；追蹤監管進展與估值壓力。"
 }
