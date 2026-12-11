@@ -1,33 +1,33 @@
 {
-  "updated_at": "2026-12-10 19:36:58 (台北時間)",
-  "updated_at_utc": "2026-12-10 11:36:58 (UTC)",
+  "updated_at": "2026-12-11 20:22:16 (台北時間)",
+  "updated_at_utc": "2026-12-11 12:22:16 (UTC)",
   "exchange_rates": {
-    "USD/TWD": 33.0302,
-    "USD/JPY": 161.117,
-    "USD/EUR": 0.9191,
-    "USD/GBP": 0.7667,
-    "USD/CNY": 6.6856,
-    "USD/AUD": 1.5162,
-    "USD/CAD": 1.4278,
-    "USD/CHF": 0.8543,
-    "USD/HKD": 7.8284,
-    "USD/KRW": 1319.2641,
-    "USD/SGD": 1.2925,
-    "USD/INR": 92.6415
+    "USD/TWD": 33.0741,
+    "USD/JPY": 161.4292,
+    "USD/EUR": 0.9254,
+    "USD/GBP": 0.7709,
+    "USD/CNY": 6.6882,
+    "USD/AUD": 1.5314,
+    "USD/CAD": 1.4367,
+    "USD/CHF": 0.8628,
+    "USD/HKD": 7.832,
+    "USD/KRW": 1325.5492,
+    "USD/SGD": 1.2945,
+    "USD/INR": 92.8399
   },
   "exchange_changes": {
-    "USD/TWD": 0.19,
-    "USD/JPY": 0.28,
-    "USD/EUR": -0.17,
-    "USD/GBP": -0.29,
-    "USD/CNY": 0.01,
-    "USD/AUD": -0.32,
-    "USD/CAD": 0.19,
-    "USD/CHF": -0.14,
-    "USD/HKD": -0.04,
-    "USD/KRW": 0.03,
-    "USD/SGD": -0.05,
-    "USD/INR": -0.04
+    "USD/TWD": 0.13,
+    "USD/JPY": 0.19,
+    "USD/EUR": 0.69,
+    "USD/GBP": 0.55,
+    "USD/CNY": 0.04,
+    "USD/AUD": 1.0,
+    "USD/CAD": 0.62,
+    "USD/CHF": 0.99,
+    "USD/HKD": 0.05,
+    "USD/KRW": 0.48,
+    "USD/SGD": 0.15,
+    "USD/INR": 0.21
   },
   "stocks": {
     "道瓊": {
@@ -65,28 +65,32 @@
   },
   "news_economy": [
     {
-      "title": "Nvidia cuts Jensen Huang's pay to $1 and warns of potential fines after alleged China spy scandal",
-      "url": "https://www.bbc.co.uk/news/articles/cw62pd2vdv0go?at_medium=RSS&at_campaign=rss"
+      "title": "UK economy stalls in October but overall growth robust",
+      "url": "https://www.bbc.co.uk/news/articles/c34gnyrvexzpo?at_medium=RSS&at_campaign=rss"
     },
     {
-      "title": "Ofcom not 'shying away from fight' with tech firms on under-16s social media ban",
-      "url": "https://www.bbc.co.uk/news/articles/c84gnypv12qxo?at_medium=RSS&at_campaign=rss"
+      "title": "Drivers charged up to 12p more per litre for petrol in 'blackspots'",
+      "url": "https://www.bbc.co.uk/news/articles/cky97rvwd9eyo?at_medium=RSS&at_campaign=rss"
     },
     {
-      "title": "Federal Reserve hikes US interest rate and signals further rises likely in 2027",
-      "url": "https://www.bbc.co.uk/news/articles/cxlylp5lg25vo?at_medium=RSS&at_campaign=rss"
+      "title": "Huang testimony angers US lawmakers despite vow to overhaul Nvidia's chip sales",
+      "url": "https://www.bbc.co.uk/news/articles/cmglr31p7w87o?at_medium=RSS&at_campaign=rss"
     },
     {
-      "title": "Businesses told to patch systems over vulnerability in Microsoft software",
-      "url": "https://www.bbc.co.uk/news/articles/c6j9mpxz8e7go?at_medium=RSS&at_campaign=rss"
+      "title": "More than £9bn lost to Covid fraud still to be recovered, MPs warn",
+      "url": "https://www.bbc.co.uk/news/articles/cw8dv2r19ev3o?at_medium=RSS&at_campaign=rss"
     },
     {
-      "title": "NI numbers and account information stolen in Hargreaves Lansdown cyber-attack",
-      "url": "https://www.bbc.co.uk/news/articles/c6vg2zw3z7wqo?at_medium=RSS&at_campaign=rss"
+      "title": "From Christmas parties to leaving dos: Should you always go to work socials?",
+      "url": "https://www.bbc.co.uk/news/articles/cm62y945g52wo?at_medium=RSS&at_campaign=rss"
     }
   ],
   "news_markets": [],
   "news_ai": [
+    {
+      "title": "Critical Windows vulnerability is under mass exploitation by a hacker free-for-all",
+      "url": "https://arstechnica.com/security/2026/12/critical-windows-vulnerability-is-under-mass-exploitation-by-dozens-of-adversaries/"
+    },
     {
       "title": "Backblaze customer found a tracking pixel that sent user file names to LinkedIn",
       "url": "https://arstechnica.com/information-technology/2026/12/backblaze-customer-found-a-tracking-pixel-that-sent-user-file-names-to-linkedin/"
@@ -102,13 +106,9 @@
     {
       "title": "Forget the hyperbole. Here's what Anthropic's encryption paper really means.",
       "url": "https://arstechnica.com/security/2026/12/forget-the-hyperbole-heres-what-anthropics-encryption-paper-really-means/"
-    },
-    {
-      "title": "VMware migration reduces Romanoff Renovations' IT costs by 40 percent",
-      "url": "https://arstechnica.com/information-technology/2026/11/vmware-migration-reduces-romanoff-renovations-it-costs-by-40-percent/"
     }
   ],
-  "forecast_economy": "經濟情勢偏弱，雲端與晶片仍是主軸；追蹤監管進展與估值壓力。",
+  "forecast_economy": "經濟情勢偏強，雲端與晶片仍是主軸；追蹤監管進展與估值壓力。",
   "forecast_markets": "",
   "forecast_ai": "AI情勢偏穩，雲端與晶片仍是主軸；追蹤監管進展與估值壓力。"
 }
