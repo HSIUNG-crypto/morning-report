@@ -1,33 +1,33 @@
 {
-  "updated_at": "2026-12-13 18:20:41 (台北時間)",
-  "updated_at_utc": "2026-12-13 10:20:41 (UTC)",
+  "updated_at": "2026-12-14 19:05:19 (台北時間)",
+  "updated_at_utc": "2026-12-14 11:05:19 (UTC)",
   "exchange_rates": {
-    "USD/TWD": 33.0729,
-    "USD/JPY": 161.3236,
-    "USD/EUR": 0.9265,
-    "USD/GBP": 0.7738,
-    "USD/CNY": 6.6956,
-    "USD/AUD": 1.5338,
-    "USD/CAD": 1.437,
-    "USD/CHF": 0.8623,
-    "USD/HKD": 7.8307,
-    "USD/KRW": 1325.5514,
-    "USD/SGD": 1.2963,
-    "USD/INR": 92.5505
+    "USD/TWD": 33.0625,
+    "USD/JPY": 161.4003,
+    "USD/EUR": 0.9269,
+    "USD/GBP": 0.774,
+    "USD/CNY": 6.688,
+    "USD/AUD": 1.5328,
+    "USD/CAD": 1.4375,
+    "USD/CHF": 0.8624,
+    "USD/HKD": 7.8308,
+    "USD/KRW": 1325.3125,
+    "USD/SGD": 1.2965,
+    "USD/INR": 92.5534
   },
   "exchange_changes": {
-    "USD/TWD": -0.0,
-    "USD/JPY": -0.0,
-    "USD/EUR": 0.0,
-    "USD/GBP": -0.01,
-    "USD/CNY": 0.05,
-    "USD/AUD": 0.05,
-    "USD/CAD": 0.01,
+    "USD/TWD": -0.03,
+    "USD/JPY": 0.05,
+    "USD/EUR": 0.04,
+    "USD/GBP": 0.03,
+    "USD/CNY": -0.11,
+    "USD/AUD": -0.07,
+    "USD/CAD": 0.03,
     "USD/CHF": 0.01,
     "USD/HKD": 0.0,
-    "USD/KRW": 0.0,
-    "USD/SGD": -0.02,
-    "USD/INR": -0.03
+    "USD/KRW": -0.02,
+    "USD/SGD": 0.02,
+    "USD/INR": 0.0
   },
   "stocks": {
     "道瓊": {
@@ -65,24 +65,24 @@
   },
   "news_economy": [
     {
-      "title": "Palace warning over Andrew bankers' North Korea links",
-      "url": "https://www.bbc.co.uk/news/articles/c64gnyz3ryepo?at_medium=RSS&at_campaign=rss"
+      "title": "BP agrees $3.6bn deal to exit North Sea after 60 years",
+      "url": "https://www.bbc.co.uk/news/articles/c9zr5zyk16r5o?at_medium=RSS&at_campaign=rss"
     },
     {
-      "title": "The hunt for missing flight MH370 is back on - but will finding it solve the mystery?",
-      "url": "https://www.bbc.co.uk/news/articles/c6x29kex5ly4o?at_medium=RSS&at_campaign=rss"
+      "title": "Meta resolves outage after Instagram, Facebook and WhatsApp go down",
+      "url": "https://www.bbc.co.uk/news/articles/ckedq7xpxql7o?at_medium=RSS&at_campaign=rss"
     },
     {
-      "title": "How to keep your parcels safe from thieves ahead of Christmas",
-      "url": "https://www.bbc.co.uk/news/articles/cm8x028v5l2yo?at_medium=RSS&at_campaign=rss"
+      "title": "Anthropic boss says 'we don't know how' AI models work",
+      "url": "https://www.bbc.co.uk/news/articles/cr0qjxl5dkwdo?at_medium=RSS&at_campaign=rss"
     },
     {
-      "title": "Ryanair and Jet2 hit by data breach on 575,000 passengers",
-      "url": "https://www.bbc.co.uk/news/articles/cwgkl47djn35o?at_medium=RSS&at_campaign=rss"
+      "title": "Should I ask my family to pay towards Christmas dinner?",
+      "url": "https://www.bbc.co.uk/news/articles/cm62p4rgnndeo?at_medium=RSS&at_campaign=rss"
     },
     {
-      "title": "Jensen Huang was unsure if he had security clearance. How is that possible?",
-      "url": "https://www.bbc.co.uk/news/articles/c3qj51gwwv2eo?at_medium=RSS&at_campaign=rss"
+      "title": "A £22 pigeon cap reveals how Britain's museums are changing - and embracing 'vibes'",
+      "url": "https://www.bbc.co.uk/news/articles/cw80820g2ppko?at_medium=RSS&at_campaign=rss"
     }
   ],
   "news_markets": [],
@@ -108,7 +108,7 @@
       "url": "https://arstechnica.com/security/2026/12/nsa-advises-immediate-transition-to-quantum-safe-crypto-what-you-should-know/"
     }
   ],
-  "forecast_economy": "經濟情勢偏弱，雲端與晶片仍是主軸；追蹤監管進展與估值壓力。",
+  "forecast_economy": "經濟情勢偏穩，雲端與晶片仍是主軸；追蹤監管進展與估值壓力。",
   "forecast_markets": "",
   "forecast_ai": "AI情勢偏穩，雲端與晶片仍是主軸；追蹤監管進展與估值壓力。"
 }
