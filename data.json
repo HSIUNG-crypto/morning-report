@@ -1,33 +1,33 @@
 {
-  "updated_at": "2026-12-14 19:05:19 (台北時間)",
-  "updated_at_utc": "2026-12-14 11:05:19 (UTC)",
+  "updated_at": "2026-12-16 01:05:57 (台北時間)",
+  "updated_at_utc": "2026-12-15 17:05:57 (UTC)",
   "exchange_rates": {
-    "USD/TWD": 33.0625,
-    "USD/JPY": 161.4003,
-    "USD/EUR": 0.9269,
-    "USD/GBP": 0.774,
-    "USD/CNY": 6.688,
-    "USD/AUD": 1.5328,
-    "USD/CAD": 1.4375,
-    "USD/CHF": 0.8624,
-    "USD/HKD": 7.8308,
-    "USD/KRW": 1325.3125,
-    "USD/SGD": 1.2965,
-    "USD/INR": 92.5534
+    "USD/TWD": 33.0804,
+    "USD/JPY": 161.7591,
+    "USD/EUR": 0.9299,
+    "USD/GBP": 0.7776,
+    "USD/CNY": 6.7017,
+    "USD/AUD": 1.5473,
+    "USD/CAD": 1.4424,
+    "USD/CHF": 0.866,
+    "USD/HKD": 7.8328,
+    "USD/KRW": 1324.7707,
+    "USD/SGD": 1.2989,
+    "USD/INR": 92.273
   },
   "exchange_changes": {
-    "USD/TWD": -0.03,
-    "USD/JPY": 0.05,
-    "USD/EUR": 0.04,
-    "USD/GBP": 0.03,
-    "USD/CNY": -0.11,
-    "USD/AUD": -0.07,
-    "USD/CAD": 0.03,
-    "USD/CHF": 0.01,
-    "USD/HKD": 0.0,
-    "USD/KRW": -0.02,
-    "USD/SGD": 0.02,
-    "USD/INR": 0.0
+    "USD/TWD": 0.05,
+    "USD/JPY": 0.22,
+    "USD/EUR": 0.32,
+    "USD/GBP": 0.47,
+    "USD/CNY": 0.2,
+    "USD/AUD": 0.95,
+    "USD/CAD": 0.34,
+    "USD/CHF": 0.42,
+    "USD/HKD": 0.03,
+    "USD/KRW": -0.04,
+    "USD/SGD": 0.19,
+    "USD/INR": -0.3
   },
   "stocks": {
     "道瓊": {
@@ -65,28 +65,32 @@
   },
   "news_economy": [
     {
-      "title": "BP agrees $3.6bn deal to exit North Sea after 60 years",
-      "url": "https://www.bbc.co.uk/news/articles/c9zr5zyk16r5o?at_medium=RSS&at_campaign=rss"
+      "title": "Sainsbury's hit by data breach as spate of cyber incidents continues",
+      "url": "https://www.bbc.co.uk/news/articles/c6wy94d84533o?at_medium=RSS&at_campaign=rss"
     },
     {
-      "title": "Meta resolves outage after Instagram, Facebook and WhatsApp go down",
-      "url": "https://www.bbc.co.uk/news/articles/ckedq7xpxql7o?at_medium=RSS&at_campaign=rss"
+      "title": "Millions of drivers face possible payment delays after car finance compensation scheme axed",
+      "url": "https://www.bbc.co.uk/news/articles/crq5vn2nw4jyo?at_medium=RSS&at_campaign=rss"
     },
     {
-      "title": "Anthropic boss says 'we don't know how' AI models work",
-      "url": "https://www.bbc.co.uk/news/articles/cr0qjxl5dkwdo?at_medium=RSS&at_campaign=rss"
+      "title": "Pay growth fails to outstrip price rises for first time in more than three years",
+      "url": "https://www.bbc.co.uk/news/articles/c65y150d1n3go?at_medium=RSS&at_campaign=rss"
     },
     {
-      "title": "Should I ask my family to pay towards Christmas dinner?",
-      "url": "https://www.bbc.co.uk/news/articles/cm62p4rgnndeo?at_medium=RSS&at_campaign=rss"
+      "title": "Tesla's self-driving system approved for whole of EU",
+      "url": "https://www.bbc.co.uk/news/articles/cmd61d5d6dvxo?at_medium=RSS&at_campaign=rss"
     },
     {
-      "title": "A £22 pigeon cap reveals how Britain's museums are changing - and embracing 'vibes'",
-      "url": "https://www.bbc.co.uk/news/articles/cw80820g2ppko?at_medium=RSS&at_campaign=rss"
+      "title": "Meet the supermarket bargain hunters doing Christmas dinner for under £20",
+      "url": "https://www.bbc.co.uk/news/articles/cm174zrx7dweo?at_medium=RSS&at_campaign=rss"
     }
   ],
   "news_markets": [],
   "news_ai": [
+    {
+      "title": "One of the most critical Windows vulnerabilities ever keeps getting hammered",
+      "url": "https://arstechnica.com/security/2026/12/one-of-the-most-critical-windows-vulnerabilities-ever-keeps-getting-hammered/"
+    },
     {
       "title": "VMware now requires “entitlement-verified logins” to access support articles",
       "url": "https://arstechnica.com/information-technology/2026/12/vmware-now-requires-entitlement-verified-logins-to-access-support-articles/"
@@ -102,13 +106,9 @@
     {
       "title": "Microsoft president says AI models converse using \"language\" humans don't understand",
       "url": "https://arstechnica.com/security/2026/12/msft-president-says-ai-models-converse-using-language-humans-dont-understand/"
-    },
-    {
-      "title": "NSA advises immediate transition to quantum-safe crypto. What you should know.",
-      "url": "https://arstechnica.com/security/2026/12/nsa-advises-immediate-transition-to-quantum-safe-crypto-what-you-should-know/"
     }
   ],
-  "forecast_economy": "經濟情勢偏穩，雲端與晶片仍是主軸；追蹤監管進展與估值壓力。",
+  "forecast_economy": "經濟情勢偏強，雲端與晶片仍是主軸；追蹤監管進展與估值壓力。",
   "forecast_markets": "",
   "forecast_ai": "AI情勢偏穩，雲端與晶片仍是主軸；追蹤監管進展與估值壓力。"
 }
