@@ -1,33 +1,33 @@
 {
-  "updated_at": "2026-12-16 01:05:57 (台北時間)",
-  "updated_at_utc": "2026-12-15 17:05:57 (UTC)",
+  "updated_at": "2026-12-16 18:20:47 (台北時間)",
+  "updated_at_utc": "2026-12-16 10:20:47 (UTC)",
   "exchange_rates": {
-    "USD/TWD": 33.0804,
-    "USD/JPY": 161.7591,
-    "USD/EUR": 0.9299,
-    "USD/GBP": 0.7776,
-    "USD/CNY": 6.7017,
-    "USD/AUD": 1.5473,
-    "USD/CAD": 1.4424,
-    "USD/CHF": 0.866,
-    "USD/HKD": 7.8328,
-    "USD/KRW": 1324.7707,
-    "USD/SGD": 1.2989,
-    "USD/INR": 92.273
+    "USD/TWD": 33.1184,
+    "USD/JPY": 161.8758,
+    "USD/EUR": 0.9297,
+    "USD/GBP": 0.7789,
+    "USD/CNY": 6.7073,
+    "USD/AUD": 1.5534,
+    "USD/CAD": 1.4422,
+    "USD/CHF": 0.868,
+    "USD/HKD": 7.8342,
+    "USD/KRW": 1340.7134,
+    "USD/SGD": 1.3001,
+    "USD/INR": 92.0782
   },
   "exchange_changes": {
-    "USD/TWD": 0.05,
-    "USD/JPY": 0.22,
-    "USD/EUR": 0.32,
-    "USD/GBP": 0.47,
-    "USD/CNY": 0.2,
-    "USD/AUD": 0.95,
-    "USD/CAD": 0.34,
-    "USD/CHF": 0.42,
-    "USD/HKD": 0.03,
-    "USD/KRW": -0.04,
-    "USD/SGD": 0.19,
-    "USD/INR": -0.3
+    "USD/TWD": 0.11,
+    "USD/JPY": 0.07,
+    "USD/EUR": -0.02,
+    "USD/GBP": 0.17,
+    "USD/CNY": 0.08,
+    "USD/AUD": 0.39,
+    "USD/CAD": -0.01,
+    "USD/CHF": 0.23,
+    "USD/HKD": 0.02,
+    "USD/KRW": 1.2,
+    "USD/SGD": 0.09,
+    "USD/INR": -0.21
   },
   "stocks": {
     "道瓊": {
@@ -65,24 +65,24 @@
   },
   "news_economy": [
     {
-      "title": "Sainsbury's hit by data breach as spate of cyber incidents continues",
-      "url": "https://www.bbc.co.uk/news/articles/c6wy94d84533o?at_medium=RSS&at_campaign=rss"
+      "title": "UK inflation rate remains at 3.6%",
+      "url": "https://www.bbc.co.uk/news/articles/ck1ewx698w3qo?at_medium=RSS&at_campaign=rss"
     },
     {
-      "title": "Millions of drivers face possible payment delays after car finance compensation scheme axed",
-      "url": "https://www.bbc.co.uk/news/articles/crq5vn2nw4jyo?at_medium=RSS&at_campaign=rss"
+      "title": "The Range, Wilko and Homebase warn customer data accessed in latest cyber breach",
+      "url": "https://www.bbc.co.uk/news/articles/c6gm30dg29rlo?at_medium=RSS&at_campaign=rss"
     },
     {
-      "title": "Pay growth fails to outstrip price rises for first time in more than three years",
-      "url": "https://www.bbc.co.uk/news/articles/c65y150d1n3go?at_medium=RSS&at_campaign=rss"
+      "title": "Government to propose £150 fee on all households to fund BBC",
+      "url": "https://www.bbc.co.uk/news/articles/cqgklvze1lp2o?at_medium=RSS&at_campaign=rss"
     },
     {
-      "title": "Tesla's self-driving system approved for whole of EU",
-      "url": "https://www.bbc.co.uk/news/articles/cmd61d5d6dvxo?at_medium=RSS&at_campaign=rss"
+      "title": "The key questions US Commerce Secretary Lutnick could face over Nvidia scandal",
+      "url": "https://www.bbc.co.uk/news/articles/cm742kd8j9qyo?at_medium=RSS&at_campaign=rss"
     },
     {
-      "title": "Meet the supermarket bargain hunters doing Christmas dinner for under £20",
-      "url": "https://www.bbc.co.uk/news/articles/cm174zrx7dweo?at_medium=RSS&at_campaign=rss"
+      "title": "Tesco plans grocery deliveries by drone",
+      "url": "https://www.bbc.co.uk/news/articles/cw143dyg47m4o?at_medium=RSS&at_campaign=rss"
     }
   ],
   "news_markets": [],
@@ -108,7 +108,7 @@
       "url": "https://arstechnica.com/security/2026/12/msft-president-says-ai-models-converse-using-language-humans-dont-understand/"
     }
   ],
-  "forecast_economy": "經濟情勢偏強，雲端與晶片仍是主軸；追蹤監管進展與估值壓力。",
+  "forecast_economy": "經濟情勢偏穩，雲端與晶片仍是主軸；追蹤監管進展與估值壓力。",
   "forecast_markets": "",
   "forecast_ai": "AI情勢偏穩，雲端與晶片仍是主軸；追蹤監管進展與估值壓力。"
 }
