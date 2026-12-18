@@ -1,33 +1,33 @@
 {
-  "updated_at": "2026-12-17 11:35:06 (台北時間)",
-  "updated_at_utc": "2026-12-17 03:35:06 (UTC)",
+  "updated_at": "2026-12-18 10:49:04 (台北時間)",
+  "updated_at_utc": "2026-12-18 02:49:04 (UTC)",
   "exchange_rates": {
-    "USD/TWD": 33.0897,
-    "USD/JPY": 162.1103,
-    "USD/EUR": 0.9353,
-    "USD/GBP": 0.7834,
-    "USD/CNY": 6.7119,
-    "USD/AUD": 1.5642,
-    "USD/CAD": 1.4465,
-    "USD/CHF": 0.8723,
-    "USD/HKD": 7.8351,
-    "USD/KRW": 1353.9482,
-    "USD/SGD": 1.3034,
-    "USD/INR": 92.2136
+    "USD/TWD": 33.0854,
+    "USD/JPY": 161.5575,
+    "USD/EUR": 0.9334,
+    "USD/GBP": 0.7825,
+    "USD/CNY": 6.713,
+    "USD/AUD": 1.5535,
+    "USD/CAD": 1.4437,
+    "USD/CHF": 0.8682,
+    "USD/HKD": 7.8343,
+    "USD/KRW": 1342.948,
+    "USD/SGD": 1.3019,
+    "USD/INR": 92.3905
   },
   "exchange_changes": {
-    "USD/TWD": -0.09,
-    "USD/JPY": 0.14,
-    "USD/EUR": 0.6,
-    "USD/GBP": 0.58,
-    "USD/CNY": 0.07,
-    "USD/AUD": 0.7,
-    "USD/CAD": 0.3,
-    "USD/CHF": 0.5,
-    "USD/HKD": 0.01,
-    "USD/KRW": 0.99,
-    "USD/SGD": 0.25,
-    "USD/INR": 0.15
+    "USD/TWD": -0.01,
+    "USD/JPY": -0.34,
+    "USD/EUR": -0.2,
+    "USD/GBP": -0.11,
+    "USD/CNY": 0.02,
+    "USD/AUD": -0.68,
+    "USD/CAD": -0.19,
+    "USD/CHF": -0.47,
+    "USD/HKD": -0.01,
+    "USD/KRW": -0.81,
+    "USD/SGD": -0.12,
+    "USD/INR": 0.19
   },
   "stocks": {
     "道瓊": {
@@ -65,24 +65,24 @@
   },
   "news_economy": [
     {
-      "title": "Interest rate vote on knife-edge ahead of decision",
+      "title": "Why some cyclists run red lights - and what could stop them",
+      "url": "https://www.bbc.co.uk/news/articles/c6kgrr3kxl47o?at_medium=RSS&at_campaign=rss"
+    },
+    {
+      "title": "House of Lords to be scrapped in Burnham's 10-year plan as Palace seeks assurances on details",
+      "url": "https://www.bbc.co.uk/news/articles/c50mddrpy3j4o?at_medium=RSS&at_campaign=rss"
+    },
+    {
+      "title": "Housing, health and welfare: BBC reporters on what PM's plan means for you",
+      "url": "https://www.bbc.co.uk/news/articles/cmp866zy9ydjo?at_medium=RSS&at_campaign=rss"
+    },
+    {
+      "title": "Crypto thefts soar past $9bn to new high, researchers say",
+      "url": "https://www.bbc.co.uk/news/articles/cr15ee24ll50o?at_medium=RSS&at_campaign=rss"
+    },
+    {
+      "title": "Interest rates held at 4% in knife-edge vote but February rise possible",
       "url": "https://www.bbc.co.uk/news/articles/c6ly7lr2zzr1o?at_medium=RSS&at_campaign=rss"
-    },
-    {
-      "title": "Burnham to unveil 10-year plan to 'put power back into people's hands'",
-      "url": "https://www.bbc.co.uk/news/articles/cwjd7m7kyke9o?at_medium=RSS&at_campaign=rss"
-    },
-    {
-      "title": "My £83 a year pension forecast was a shock - it's never too late to start saving",
-      "url": "https://www.bbc.co.uk/news/articles/c63rg228pjrpo?at_medium=RSS&at_campaign=rss"
-    },
-    {
-      "title": "Microsoft and Amazon join Trump's AI pact as tech boss warns of mounting cyber-attacks",
-      "url": "https://www.bbc.co.uk/news/articles/cq98xxl48wy6o?at_medium=RSS&at_campaign=rss"
-    },
-    {
-      "title": "Nvidia boss Huang admitted more sexual encounters with foreigners to members of US Congress",
-      "url": "https://www.bbc.co.uk/news/articles/crly5ke0gx7eo?at_medium=RSS&at_campaign=rss"
     }
   ],
   "news_markets": [],
