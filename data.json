@@ -1,33 +1,33 @@
 {
-  "updated_at": "2026-12-22 12:26:35 (台北時間)",
-  "updated_at_utc": "2026-12-22 04:26:35 (UTC)",
+  "updated_at": "2026-12-23 11:42:37 (台北時間)",
+  "updated_at_utc": "2026-12-23 03:42:37 (UTC)",
   "exchange_rates": {
-    "USD/TWD": 33.0439,
-    "USD/JPY": 161.6863,
-    "USD/EUR": 0.9346,
-    "USD/GBP": 0.7825,
-    "USD/CNY": 6.712,
-    "USD/AUD": 1.5414,
-    "USD/CAD": 1.4387,
-    "USD/CHF": 0.8664,
-    "USD/HKD": 7.8313,
-    "USD/KRW": 1333.0764,
-    "USD/SGD": 1.3013,
-    "USD/INR": 92.4967
+    "USD/TWD": 33.1032,
+    "USD/JPY": 161.6419,
+    "USD/EUR": 0.9344,
+    "USD/GBP": 0.7818,
+    "USD/CNY": 6.7124,
+    "USD/AUD": 1.5382,
+    "USD/CAD": 1.4347,
+    "USD/CHF": 0.8649,
+    "USD/HKD": 7.8337,
+    "USD/KRW": 1337.5444,
+    "USD/SGD": 1.3008,
+    "USD/INR": 92.8193
   },
   "exchange_changes": {
-    "USD/TWD": -0.21,
-    "USD/JPY": 0.02,
-    "USD/EUR": -0.16,
-    "USD/GBP": 0.03,
-    "USD/CNY": 0.05,
-    "USD/AUD": -0.36,
-    "USD/CAD": -0.2,
-    "USD/CHF": -0.23,
-    "USD/HKD": -0.05,
-    "USD/KRW": -0.68,
-    "USD/SGD": -0.07,
-    "USD/INR": -0.1
+    "USD/TWD": 0.18,
+    "USD/JPY": -0.03,
+    "USD/EUR": -0.02,
+    "USD/GBP": -0.09,
+    "USD/CNY": 0.01,
+    "USD/AUD": -0.21,
+    "USD/CAD": -0.28,
+    "USD/CHF": -0.17,
+    "USD/HKD": 0.03,
+    "USD/KRW": 0.34,
+    "USD/SGD": -0.04,
+    "USD/INR": 0.35
   },
   "stocks": {
     "道瓊": {
@@ -65,24 +65,24 @@
   },
   "news_economy": [
     {
-      "title": "US Congress passes AI chip export restrictions in wake of Nvidia scandal",
+      "title": "'Dunesday' lifts Hollywood box office past $10bn for first time since pandemic",
+      "url": "https://www.bbc.co.uk/news/articles/cxj004drvqj2o?at_medium=RSS&at_campaign=rss"
+    },
+    {
+      "title": "Festive 1p supermarket veg sale causes farmer fury",
+      "url": "https://www.bbc.co.uk/news/articles/cmdxxrky7xpeo?at_medium=RSS&at_campaign=rss"
+    },
+    {
+      "title": "China and EU criticise US move to restrict AI chip exports",
       "url": "https://www.bbc.co.uk/news/articles/ckq66r34m9z0o?at_medium=RSS&at_campaign=rss"
     },
     {
-      "title": "US passes bill to ban prediction market bets on death and war",
-      "url": "https://www.bbc.co.uk/news/articles/c6y88941pj2vo?at_medium=RSS&at_campaign=rss"
+      "title": "UK government borrows less than expected in November",
+      "url": "https://www.bbc.co.uk/news/articles/ckg558lj0m70o?at_medium=RSS&at_campaign=rss"
     },
     {
-      "title": "'They could end up being your boss': The risks and rewards of workplace romances",
-      "url": "https://www.bbc.co.uk/news/articles/cqlymmdy7djko?at_medium=RSS&at_campaign=rss"
-    },
-    {
-      "title": "Microsoft boss calls out 'ever-increasing tax' created by new AI models",
-      "url": "https://www.bbc.co.uk/news/articles/cwm22n3r0575o?at_medium=RSS&at_campaign=rss"
-    },
-    {
-      "title": "Keep the labels and sell it straight away - how to make money from unwanted Christmas presents",
-      "url": "https://www.bbc.co.uk/news/articles/c35y19vlx8vpo?at_medium=RSS&at_campaign=rss"
+      "title": "Roblox sued for 'empty promises' over child safety",
+      "url": "https://www.bbc.co.uk/news/articles/c6zxxg4n80wvo?at_medium=RSS&at_campaign=rss"
     }
   ],
   "news_markets": [],
@@ -108,7 +108,7 @@
       "url": "https://arstechnica.com/security/2026/12/critical-windows-vulnerability-is-under-mass-exploitation-by-dozens-of-adversaries/"
     }
   ],
-  "forecast_economy": "經濟情勢偏弱，雲端與晶片仍是主軸；追蹤監管進展與估值壓力。",
+  "forecast_economy": "經濟情勢偏穩，雲端與晶片仍是主軸；追蹤監管進展與估值壓力。",
   "forecast_markets": "",
   "forecast_ai": "AI情勢偏穩，雲端與晶片仍是主軸；追蹤監管進展與估值壓力。"
 }
