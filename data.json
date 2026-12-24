@@ -1,33 +1,33 @@
 {
-  "updated_at": "2026-12-23 11:42:37 (台北時間)",
-  "updated_at_utc": "2026-12-23 03:42:37 (UTC)",
+  "updated_at": "2026-12-24 11:45:34 (台北時間)",
+  "updated_at_utc": "2026-12-24 03:45:34 (UTC)",
   "exchange_rates": {
-    "USD/TWD": 33.1032,
-    "USD/JPY": 161.6419,
-    "USD/EUR": 0.9344,
-    "USD/GBP": 0.7818,
-    "USD/CNY": 6.7124,
-    "USD/AUD": 1.5382,
-    "USD/CAD": 1.4347,
-    "USD/CHF": 0.8649,
-    "USD/HKD": 7.8337,
-    "USD/KRW": 1337.5444,
-    "USD/SGD": 1.3008,
-    "USD/INR": 92.8193
+    "USD/TWD": 33.0986,
+    "USD/JPY": 161.8149,
+    "USD/EUR": 0.9365,
+    "USD/GBP": 0.7842,
+    "USD/CNY": 6.7114,
+    "USD/AUD": 1.5388,
+    "USD/CAD": 1.437,
+    "USD/CHF": 0.8659,
+    "USD/HKD": 7.8358,
+    "USD/KRW": 1338.1872,
+    "USD/SGD": 1.3012,
+    "USD/INR": 92.9134
   },
   "exchange_changes": {
-    "USD/TWD": 0.18,
-    "USD/JPY": -0.03,
-    "USD/EUR": -0.02,
-    "USD/GBP": -0.09,
-    "USD/CNY": 0.01,
-    "USD/AUD": -0.21,
-    "USD/CAD": -0.28,
-    "USD/CHF": -0.17,
+    "USD/TWD": -0.01,
+    "USD/JPY": 0.11,
+    "USD/EUR": 0.22,
+    "USD/GBP": 0.31,
+    "USD/CNY": -0.01,
+    "USD/AUD": 0.04,
+    "USD/CAD": 0.16,
+    "USD/CHF": 0.12,
     "USD/HKD": 0.03,
-    "USD/KRW": 0.34,
-    "USD/SGD": -0.04,
-    "USD/INR": 0.35
+    "USD/KRW": 0.05,
+    "USD/SGD": 0.03,
+    "USD/INR": 0.1
   },
   "stocks": {
     "道瓊": {
@@ -65,24 +65,24 @@
   },
   "news_economy": [
     {
-      "title": "'Dunesday' lifts Hollywood box office past $10bn for first time since pandemic",
-      "url": "https://www.bbc.co.uk/news/articles/cxj004drvqj2o?at_medium=RSS&at_campaign=rss"
+      "title": "US and China agree to extend trade truce by six months",
+      "url": "https://www.bbc.co.uk/news/articles/cwr55m6j35r9o?at_medium=RSS&at_campaign=rss"
     },
     {
-      "title": "Festive 1p supermarket veg sale causes farmer fury",
-      "url": "https://www.bbc.co.uk/news/articles/cmdxxrky7xpeo?at_medium=RSS&at_campaign=rss"
+      "title": "Pet owners given more information on vet costs as reforms kick in",
+      "url": "https://www.bbc.co.uk/news/articles/c6p33w0xkvw1o?at_medium=RSS&at_campaign=rss"
     },
     {
-      "title": "China and EU criticise US move to restrict AI chip exports",
-      "url": "https://www.bbc.co.uk/news/articles/ckq66r34m9z0o?at_medium=RSS&at_campaign=rss"
+      "title": "South Korea's 'divorce of the century' closes as court confirms $700m settlement",
+      "url": "https://www.bbc.co.uk/news/articles/cmn44v8jndqvo?at_medium=RSS&at_campaign=rss"
     },
     {
-      "title": "UK government borrows less than expected in November",
-      "url": "https://www.bbc.co.uk/news/articles/ckg558lj0m70o?at_medium=RSS&at_campaign=rss"
+      "title": "Why new US chip controls will be all but impossible to enforce",
+      "url": "https://www.bbc.co.uk/news/articles/cm200p74pq3eo?at_medium=RSS&at_campaign=rss"
     },
     {
-      "title": "Roblox sued for 'empty promises' over child safety",
-      "url": "https://www.bbc.co.uk/news/articles/c6zxxg4n80wvo?at_medium=RSS&at_campaign=rss"
+      "title": "Anthropic's internal AI agents could cheat safety controls, report says",
+      "url": "https://www.bbc.co.uk/news/articles/cq622mjrxxrdo?at_medium=RSS&at_campaign=rss"
     }
   ],
   "news_markets": [],
