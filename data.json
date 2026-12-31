@@ -1,33 +1,33 @@
 {
-  "updated_at": "2026-12-30 11:49:18 (台北時間)",
-  "updated_at_utc": "2026-12-30 03:49:18 (UTC)",
+  "updated_at": "2026-12-31 11:56:15 (台北時間)",
+  "updated_at_utc": "2026-12-31 03:56:15 (UTC)",
   "exchange_rates": {
-    "USD/TWD": 33.0524,
-    "USD/JPY": 162.6795,
-    "USD/EUR": 0.9389,
-    "USD/GBP": 0.7837,
-    "USD/CNY": 6.6822,
-    "USD/AUD": 1.5377,
-    "USD/CAD": 1.4386,
-    "USD/CHF": 0.867,
-    "USD/HKD": 7.8386,
-    "USD/KRW": 1331.3417,
-    "USD/SGD": 1.3004,
-    "USD/INR": 93.631
+    "USD/TWD": 33.112,
+    "USD/JPY": 162.4611,
+    "USD/EUR": 0.9431,
+    "USD/GBP": 0.7869,
+    "USD/CNY": 6.6754,
+    "USD/AUD": 1.5448,
+    "USD/CAD": 1.4419,
+    "USD/CHF": 0.8685,
+    "USD/HKD": 7.841,
+    "USD/KRW": 1333.8847,
+    "USD/SGD": 1.3022,
+    "USD/INR": 93.7666
   },
   "exchange_changes": {
-    "USD/TWD": -0.18,
-    "USD/JPY": 0.07,
-    "USD/EUR": 0.27,
-    "USD/GBP": 0.11,
-    "USD/CNY": -0.14,
-    "USD/AUD": 0.05,
+    "USD/TWD": 0.18,
+    "USD/JPY": -0.13,
+    "USD/EUR": 0.45,
+    "USD/GBP": 0.41,
+    "USD/CNY": -0.1,
+    "USD/AUD": 0.46,
     "USD/CAD": 0.23,
-    "USD/CHF": 0.25,
-    "USD/HKD": 0.0,
-    "USD/KRW": -0.54,
-    "USD/SGD": -0.05,
-    "USD/INR": 0.11
+    "USD/CHF": 0.17,
+    "USD/HKD": 0.03,
+    "USD/KRW": 0.19,
+    "USD/SGD": 0.14,
+    "USD/INR": 0.14
   },
   "stocks": {
     "道瓊": {
@@ -65,24 +65,24 @@
   },
   "news_economy": [
     {
-      "title": "Discount retailer Poundstretcher on brink of administration",
-      "url": "https://www.bbc.co.uk/news/articles/cq999y8ezkxxo?at_medium=RSS&at_campaign=rss"
+      "title": "Boss of Gucci owner apologises after saying they 'milk' big spenders like cows",
+      "url": "https://www.bbc.co.uk/news/articles/c68jj04n48meo?at_medium=RSS&at_campaign=rss"
+    },
+    {
+      "title": "Rising costs and fears of blackouts: Inside the battle to keep Britain's lights on",
+      "url": "https://www.bbc.co.uk/news/articles/cwz0kze7zxjmo?at_medium=RSS&at_campaign=rss"
+    },
+    {
+      "title": "Australian supermarket giant Woolworths says cyber-attack cost it $647m",
+      "url": "https://www.bbc.co.uk/news/articles/cm933gg8dwl2o?at_medium=RSS&at_campaign=rss"
+    },
+    {
+      "title": "Meta AI boss apologises for using slur and calling humans 'stupid' in leaked audio",
+      "url": "https://www.bbc.co.uk/news/articles/c6877pgrel7jo?at_medium=RSS&at_campaign=rss"
     },
     {
       "title": "Google says cutting-edge AI code stolen in Christmas hack",
       "url": "https://www.bbc.co.uk/news/articles/cw3dd82971jgo?at_medium=RSS&at_campaign=rss"
-    },
-    {
-      "title": "India's biggest corporate feuds that went public in 2026",
-      "url": "https://www.bbc.co.uk/news/articles/cqdr11k4ge82o?at_medium=RSS&at_campaign=rss"
-    },
-    {
-      "title": "'I'm not a size 10!' - Your rights to return Christmas presents",
-      "url": "https://www.bbc.co.uk/news/articles/cj5y1z6kzzxro?at_medium=RSS&at_campaign=rss"
-    },
-    {
-      "title": "Trump says he will not sign bill that puts tight limits on AI chip exports",
-      "url": "https://www.bbc.co.uk/news/articles/cr4ggw79p2qvo?at_medium=RSS&at_campaign=rss"
     }
   ],
   "news_markets": [],
