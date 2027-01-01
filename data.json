@@ -1,33 +1,33 @@
 {
-  "updated_at": "2026-12-31 11:56:15 (台北時間)",
-  "updated_at_utc": "2026-12-31 03:56:15 (UTC)",
+  "updated_at": "2027-01-01 12:09:04 (台北時間)",
+  "updated_at_utc": "2027-01-01 04:09:04 (UTC)",
   "exchange_rates": {
-    "USD/TWD": 33.112,
-    "USD/JPY": 162.4611,
-    "USD/EUR": 0.9431,
-    "USD/GBP": 0.7869,
-    "USD/CNY": 6.6754,
-    "USD/AUD": 1.5448,
-    "USD/CAD": 1.4419,
-    "USD/CHF": 0.8685,
-    "USD/HKD": 7.841,
-    "USD/KRW": 1333.8847,
-    "USD/SGD": 1.3022,
-    "USD/INR": 93.7666
+    "USD/TWD": 33.169,
+    "USD/JPY": 162.7385,
+    "USD/EUR": 0.9459,
+    "USD/GBP": 0.7877,
+    "USD/CNY": 6.6763,
+    "USD/AUD": 1.5433,
+    "USD/CAD": 1.4442,
+    "USD/CHF": 0.8725,
+    "USD/HKD": 7.8428,
+    "USD/KRW": 1329.6675,
+    "USD/SGD": 1.3032,
+    "USD/INR": 93.6271
   },
   "exchange_changes": {
-    "USD/TWD": 0.18,
-    "USD/JPY": -0.13,
-    "USD/EUR": 0.45,
-    "USD/GBP": 0.41,
-    "USD/CNY": -0.1,
-    "USD/AUD": 0.46,
-    "USD/CAD": 0.23,
-    "USD/CHF": 0.17,
-    "USD/HKD": 0.03,
-    "USD/KRW": 0.19,
-    "USD/SGD": 0.14,
-    "USD/INR": 0.14
+    "USD/TWD": 0.17,
+    "USD/JPY": 0.17,
+    "USD/EUR": 0.3,
+    "USD/GBP": 0.1,
+    "USD/CNY": 0.01,
+    "USD/AUD": -0.1,
+    "USD/CAD": 0.16,
+    "USD/CHF": 0.46,
+    "USD/HKD": 0.02,
+    "USD/KRW": -0.32,
+    "USD/SGD": 0.08,
+    "USD/INR": -0.15
   },
   "stocks": {
     "道瓊": {
@@ -65,24 +65,24 @@
   },
   "news_economy": [
     {
-      "title": "Boss of Gucci owner apologises after saying they 'milk' big spenders like cows",
-      "url": "https://www.bbc.co.uk/news/articles/c68jj04n48meo?at_medium=RSS&at_campaign=rss"
+      "title": "Trump raises US auto tariffs on Canada in trade war escalation",
+      "url": "https://www.bbc.co.uk/news/articles/cxr556j571y1o?at_medium=RSS&at_campaign=rss"
     },
     {
-      "title": "Rising costs and fears of blackouts: Inside the battle to keep Britain's lights on",
-      "url": "https://www.bbc.co.uk/news/articles/cwz0kze7zxjmo?at_medium=RSS&at_campaign=rss"
+      "title": "Why has the US banned Chinese cars?",
+      "url": "https://www.bbc.co.uk/news/articles/c6kgxrvmg0m7o?at_medium=RSS&at_campaign=rss"
     },
     {
-      "title": "Australian supermarket giant Woolworths says cyber-attack cost it $647m",
-      "url": "https://www.bbc.co.uk/news/articles/cm933gg8dwl2o?at_medium=RSS&at_campaign=rss"
+      "title": "From Gucci to Lululemon: How a boss's blunder can hurt a business",
+      "url": "https://www.bbc.co.uk/news/articles/cvj66889373do?at_medium=RSS&at_campaign=rss"
     },
     {
-      "title": "Meta AI boss apologises for using slur and calling humans 'stupid' in leaked audio",
-      "url": "https://www.bbc.co.uk/news/articles/c6877pgrel7jo?at_medium=RSS&at_campaign=rss"
+      "title": "Household energy bills forecast to fall in spring - but by just 1%",
+      "url": "https://www.bbc.co.uk/news/articles/cr1eegddg6ewo?at_medium=RSS&at_campaign=rss"
     },
     {
-      "title": "Google says cutting-edge AI code stolen in Christmas hack",
-      "url": "https://www.bbc.co.uk/news/articles/cw3dd82971jgo?at_medium=RSS&at_campaign=rss"
+      "title": "Trump signs legislation to ban Chinese cars from US market",
+      "url": "https://www.bbc.co.uk/news/articles/cr622xg3x9z9o?at_medium=RSS&at_campaign=rss"
     }
   ],
   "news_markets": [],
